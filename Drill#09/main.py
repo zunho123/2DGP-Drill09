@@ -21,11 +21,14 @@ def reset_world():
     global world
     global boy
 
+    grass_back = Grass(400, 30)
+    game_world.add_object(grass_back, 0)
+
     boy = Boy()
     game_world.add_object(boy, 1)
 
-    grass = Grass()
-    game_world.add_object(grass, 0)
+    grass_front = Grass(400, 45)
+    game_world.add_object(grass_front, 1)
 
 
 def update_world():
@@ -38,7 +41,6 @@ def render_world():
 
 
 running = True
-
 
 
 open_canvas()
